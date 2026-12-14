@@ -1,0 +1,8 @@
+{
+  "name": "ERKAJA ReStep",
+  "description": "Profil perusahaan dan katalog e-commerce fesyen berkelanjutan terintegrasi dari bahan daur ulang dan ramah lingkungan — Langkah Hijau, Jejak Bermakna.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
