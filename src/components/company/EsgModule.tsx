@@ -33,9 +33,11 @@ export function EsgModule() {
         </h3>
         <p className="text-sm text-[#5C5E58] leading-relaxed mb-4">
           Program unggulan{' '}
-          <strong>“10 Produk Terjual = 1 Paket Seragam &amp; Sepatu Sekolah”</strong>{' '}
-          untuk siswa di sekitar bank sampah mitra, disertai lokakarya pilah limbah
-          tekstil/plastik di sekolah dan program{' '}
+          <strong>“Beasiswa ERKAJA Green Scholars (Environmental Sustainability)”</strong>{' '}
+          yang menyisihkan sebagian hasil penjualan untuk mendukung biaya kuliah
+          mahasiswa di jurusan terkait keberlanjutan lingkungan (seperti Ilmu
+          Lingkungan, Teknik Lingkungan, Kehutanan, dan Ekonomi Sumber Daya &amp;
+          Lingkungan), disertai dukungan riset ekonomi sirkular serta program{' '}
           <strong>ReStep Circular Take-Back</strong> (pelanggan mendapat voucher diskon
           15% saat mengembalikan pakaian atau sepatu lama untuk didaur ulang).
         </p>

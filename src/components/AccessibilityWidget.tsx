@@ -302,7 +302,7 @@ export function AccessibilityWidget({ fallbackSpeechText }: AccessibilityWidgetP
       )}
 
       {/* Quick status chips above floating button when active speech / click-to-read runs */}
-      <div className="fixed bottom-[20px] right-[20px] z-40 flex flex-col items-end gap-[8px]">
+      <div className="fixed bottom-[76px] right-[20px] z-40 flex flex-col items-end gap-[8px]">
         {(clickToRead || speechStatus !== 'idle') && !isDrawerOpen && (
           <div
             role="status"

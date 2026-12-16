@@ -2142,6 +2142,13 @@ export const TRANSLATIONS = {
         'Kemitraan Adil dengan 38 Pengrajin & Penjahit Lokal',
         'Transparansi Jejak Material per Produk',
       ],
+      locationTitle: 'Lokasi Perusahaan',
+      locationOffice: 'Kantor Pusat ERKAJA ReStep',
+      locationAddressLabel: 'Alamat lengkap:',
+      locationAddress:
+        'Jl. Rawamangun Muka Raya No. 11, RT.11/RW.14, Rawamangun, Kec. Pulo Gadung, Kota Jakarta Timur, DKI Jakarta 13220',
+      copyAddress: 'Salin Alamat',
+      copiedAddress: 'Alamat Tersalin',
       orgChartTitle: 'Struktur Organisasi & Tim Kepemimpinan',
       orgChartSubtitle:
         'Pembagian peran inti ERKAJA ReStep yang terkoordinasi langsung di bawah kepemimpinan CEO.',
@@ -2587,6 +2594,13 @@ export const TRANSLATIONS = {
         'Equitable Partnership with 38 Artisans & Tailors',
         'Verified Material Traceability per Item',
       ],
+      locationTitle: 'Company Location',
+      locationOffice: 'ERKAJA ReStep Headquarters',
+      locationAddressLabel: 'Full address:',
+      locationAddress:
+        'Jl. Rawamangun Muka Raya No. 11, RT.11/RW.14, Rawamangun, Kec. Pulo Gadung, Kota Jakarta Timur, DKI Jakarta 13220',
+      copyAddress: 'Copy Address',
+      copiedAddress: 'Address Copied',
       orgChartTitle: 'Leadership & Organization Structure',
       orgChartSubtitle:
         'Core role distribution across ERKAJA ReStep reporting directly beneath the CEO.',

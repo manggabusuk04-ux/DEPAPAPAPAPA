@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Check, Copy, MapPin } from 'lucide-react';
 import { Language, TRANSLATIONS } from '../data/content';
 import { OrganizationStructure } from './OrganizationStructure';
 
@@ -10,8 +11,17 @@ type ManagementTab = 'managers' | 'poac' | 'targets';
 
 export function AboutSection({ lang }: AboutSectionProps) {
   const [activeTab, setActiveTab] = useState<ManagementTab>('managers');
+  const [addressCopied, setAddressCopied] = useState(false);
   const t = TRANSLATIONS[lang].about;
   const m = t.managementTabs;
+
+  const handleCopyAddress = () => {
+    if (navigator.clipboard?.writeText) {
+      navigator.clipboard.writeText(t.locationAddress).catch(() => {});
+    }
+    setAddressCopied(true);
+    window.setTimeout(() => setAddressCopied(false), 1800);
+  };
 
   const pillars = [
     {
@@ -77,6 +87,47 @@ export function AboutSection({ lang }: AboutSectionProps) {
               )}
             </span>
           ))}
+        </div>
+
+        {/* Company Location Card */}
+        <div className="mt-8 p-5 sm:p-6 rounded-xl bg-[#FFFFFF] border border-[#E2DDD0] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div className="flex items-start gap-3.5">
+            <div className="w-10 h-10 rounded-lg bg-[#E9EDE4] text-[#4A5D3F] flex items-center justify-center shrink-0 mt-0.5">
+              <MapPin className="w-5 h-5" aria-hidden="true" />
+            </div>
+            <div className="space-y-1">
+              <p className="text-xs font-semibold tracking-wider text-[#4A5D3F]">
+                {t.locationTitle}
+              </p>
+              <h3 className="font-display text-base sm:text-lg font-semibold text-[#1E201D]">
+                {t.locationOffice}
+              </h3>
+              <p className="text-xs sm:text-sm text-[#5C5E58] leading-relaxed">
+                <strong className="font-semibold text-[#1E201D]">
+                  {t.locationAddressLabel}
+                </strong>{' '}
+                {t.locationAddress}
+              </p>
+            </div>
+          </div>
+
+          <button
+            type="button"
+            onClick={handleCopyAddress}
+            className="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-lg border border-[#D4CFC2] bg-[#F9F8F4] text-xs font-semibold text-[#1E201D] hover:bg-[#EFECE3] transition-colors whitespace-nowrap shrink-0 self-start sm:self-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4A5D3F]"
+          >
+            {addressCopied ? (
+              <>
+                <Check className="w-3.5 h-3.5 text-[#4A5D3F]" aria-hidden="true" />
+                <span className="text-[#4A5D3F]">{t.copiedAddress}</span>
+              </>
+            ) : (
+              <>
+                <Copy className="w-3.5 h-3.5 text-[#5C5E58]" aria-hidden="true" />
+                <span>{t.copyAddress}</span>
+              </>
+            )}
+          </button>
         </div>
 
         {/* Organizational Chart Branching Below Vision & Mission */}

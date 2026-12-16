@@ -82,13 +82,28 @@ export function Navbar({
   return (
     <header className="sticky top-0 z-40 w-full bg-[#F9F8F4]/95 backdrop-blur-md border-b border-[#E2DDD0]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 h-16 flex items-center justify-between gap-4 lg:gap-8">
-        {/* Zone 1: Brand wordmark */}
+        {/* Zone 1: Brand logo + wordmark */}
         <button
           type="button"
           onClick={() => handleLinkClick('beranda')}
-          className="font-display text-lg sm:text-xl font-semibold tracking-tight text-[#1E201D] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4A5D3F] rounded-sm"
+          className="group inline-flex items-center gap-2.5 font-display text-lg sm:text-xl font-semibold tracking-tight text-[#1E201D] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4A5D3F] rounded-lg py-0.5 pr-1"
         >
-          ERKAJA ReStep
+          <svg
+            viewBox="0 0 36 36"
+            aria-hidden="true"
+            className="w-8 h-8 sm:w-9 sm:h-9 shrink-0 text-[#4A5D3F] group-hover:text-[#38482F] transition-colors duration-200"
+          >
+            <rect width="36" height="36" rx="9.5" fill="currentColor" />
+            <path
+              d="M24.8 10.6 C16.0 10.4 10.8 16.0 12.1 24.4 C12.2 24.9 12.7 25.1 13.1 25.1 C20.4 26.2 25.3 20.4 24.8 10.6 Z"
+              fill="#F9F8F4"
+            />
+            <path
+              d="M11.6 25.5 C13.5 21.4 16.6 18.0 21.4 15.4 C17.6 18.6 14.9 21.8 13.4 25.9 Z"
+              fill="currentColor"
+            />
+          </svg>
+          <span>ERKAJA ReStep</span>
         </button>
 
         {/* Zone 2: Center navigation links + Perusahaan Dropdown */}
